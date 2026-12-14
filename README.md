@@ -132,8 +132,8 @@ every time.
 
 ## What this is not
 
-Not an audit, not production-ready, no security certification, and no license claim
-beyond the repository defaults. It is a personal teaching build and measurement log.
+Not an audit, not production-ready, and no security certification. Licensed under
+MIT (see [`LICENSE`](LICENSE)). It is a personal teaching build and measurement log.
 
 - x402 on Stellar: https://developers.stellar.org/docs/build/agentic-payments/x402
 - x402 quickstart and exact-scheme spec: https://www.x402.org
